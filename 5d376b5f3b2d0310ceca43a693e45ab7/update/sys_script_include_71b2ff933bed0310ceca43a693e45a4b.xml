@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snp_indian_mut_0.MutualFundRestProcessor</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>MutualFundRestProcessor</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[class MutualFundRestProcessor {
+
+	process(fundId) {
+        try {
+            var request = new sn_ws.RESTMessageV2();
+            request.setHttpMethod('GET');
+            request.setEndpoint('https://api.mfapi.in/mf/' + fundId);
+            var response = request.execute();
+
+            var responseBody = response.getBody();
+            var responseStatus = response.getStatusCode();
+
+            if(responseStatus == 200 || responseStatus == 201) {
+                var responseData = JSON.parse(responseBody);
+                return this.save(responseData);
+            }
+        } catch (error) {
+            gs.error('Error processing mutual fund data: ' + error.message);
+        }
+    }
+
+	save(responseData) {
+		var meta = responseData?.meta;
+
+		var fundRec = new GlideRecord('x_snp_indian_mut_0_mutual_fund');
+		var fundIsNew = !fundRec.get('scheme_code', meta?.scheme_code);
+		if (fundIsNew) fundRec.initialize();
+		fundRec.fund_house = meta?.fund_house;
+		fundRec.scheme_type = meta?.scheme_type;
+		fundRec.scheme_category = meta?.scheme_category;
+		fundRec.scheme_code = meta?.scheme_code;
+		fundRec.scheme_name = meta?.scheme_name;
+		fundRec.isin_growth = meta?.isin_growth;
+		fundRec.isin_div_reinvestment = meta?.isin_div_reinvestment;
+		var fundSysId = fundIsNew ? fundRec.insert() : (fundRec.update(), fundRec.getUniqueValue());
+
+		responseData?.data?.forEach(function(entry) {
+			var navDate = entry?.date.split('-').reverse().join('-');
+			var navRec = new GlideRecord('x_snp_indian_mut_0_mutual_fund_nav');
+			navRec.addQuery('mutual_fund', fundSysId);
+			navRec.addQuery('date', navDate);
+			navRec.query();
+			var navIsNew = !navRec.next();
+			if (navIsNew) navRec.initialize();
+			navRec.mutual_fund = fundSysId;
+			navRec.date = navDate;
+			navRec.nav = entry?.nav;
+			navIsNew ? navRec.insert() : navRec.update();
+		});
+
+		return fundSysId;
+	}
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:48:19</sys_created_on>
+        <sys_id>71b2ff933bed0310ceca43a693e45a4b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>MutualFundRestProcessor</sys_name>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_update_name>sys_script_include_71b2ff933bed0310ceca43a693e45a4b</sys_update_name>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 23:18:16</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="099a275b3b6d0310ceca43a693e45afd" label="Data Request" max_length="40" name="x_snp_indian_mut_0_data_request" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Fund ID" mandatory="true" max_length="50" name="fund_id" type="string"/>
+    </element>
+</database>

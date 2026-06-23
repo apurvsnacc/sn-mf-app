@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="83186f1f3b2d0310ceca43a693e45ab4" label="Mutual Fund" max_length="40" name="x_snp_indian_mut_0_mutual_fund" type="collection">
+        <element label="Scheme Type" max_length="100" name="scheme_type" type="string"/>
+        <element label="Fund House" max_length="500" name="fund_house" type="string"/>
+        <element label="ISIN Div Reinvestment" max_length="100" name="isin_div_reinvestment" type="string"/>
+        <element label="Scheme Category" max_length="200" name="scheme_category" type="string"/>
+        <element label="ISIN Growth" max_length="100" name="isin_growth" type="string"/>
+        <element label="Scheme Code" max_length="100" name="scheme_code" type="string"/>
+        <element display="true" label="Scheme Name" max_length="200" name="scheme_name" type="string"/>
+    </element>
+</database>

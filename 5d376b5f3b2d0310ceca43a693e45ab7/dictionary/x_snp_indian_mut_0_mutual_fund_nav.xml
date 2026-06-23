@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0cc9a3973b6d0310ceca43a693e45ad0" label="Mutual Fund NAV" max_length="40" name="x_snp_indian_mut_0_mutual_fund_nav" type="collection">
+        <element label="Date" max_length="40" name="date" type="glide_date"/>
+        <element label="Mutual Fund" max_length="32" name="mutual_fund" reference="x_snp_indian_mut_0_mutual_fund" type="reference"/>
+        <element label="NAV" max_length="40" name="nav" type="float"/>
+        <index name="index">
+            <element name="mutual_fund"/>
+        </index>
+    </element>
+</database>

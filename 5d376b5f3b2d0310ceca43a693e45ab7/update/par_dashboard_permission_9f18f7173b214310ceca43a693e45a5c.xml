@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Mutual Fund Dashboard">071837173b214310ceca43a693e45a46</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 23:10:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9f18f7173b214310ceca43a693e45a5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>071837173b214310ceca43a693e45a46</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_update_name>par_dashboard_permission_9f18f7173b214310ceca43a693e45a5c</sys_update_name>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 23:10:45</sys_updated_on>
+        <user display_value="Apurv Deshpande">b4e60ee72b4376d47f3df181f291bf2c</user>
+    </par_dashboard_permission>
+</record_update>

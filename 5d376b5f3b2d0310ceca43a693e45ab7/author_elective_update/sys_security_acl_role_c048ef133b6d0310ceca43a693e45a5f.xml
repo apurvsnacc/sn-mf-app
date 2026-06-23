@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:01:28</sys_created_on>
+        <sys_id>c048ef133b6d0310ceca43a693e45a5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snp_indian_mut_0_mutual_fund.x_snp_indian_mut_0.mutual_fund_user</sys_name>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_security_acl display_value="x_snp_indian_mut_0_mutual_fund">4448ef133b6d0310ceca43a693e45a40</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_c048ef133b6d0310ceca43a693e45a5f</sys_update_name>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 22:01:28</sys_updated_on>
+        <sys_user_role display_value="x_snp_indian_mut_0.mutual_fund_user" name="x_snp_indian_mut_0.mutual_fund_user">ef38a3df3b2d0310ceca43a693e45ae1</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</application>
+        <file_path/>
+        <instance_id>871fa0ebeb8f46d4c040fddacad0cdd7</instance_id>
+        <instance_name>simplifynextpteltddemo1</instance_name>
+        <name>sys_security_acl_role_c048ef133b6d0310ceca43a693e45a5f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>apurv.deshpande</sys_created_by><sys_created_on>2026-06-23 22:01:28</sys_created_on><sys_id>c048ef133b6d0310ceca43a693e45a5f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snp_indian_mut_0_mutual_fund.x_snp_indian_mut_0.mutual_fund_user</sys_name><sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package><sys_policy/><sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope><sys_security_acl display_value="x_snp_indian_mut_0_mutual_fund">4448ef133b6d0310ceca43a693e45a40</sys_security_acl><sys_update_name>sys_security_acl_role_c048ef133b6d0310ceca43a693e45a5f</sys_update_name><sys_updated_by>apurv.deshpande</sys_updated_by><sys_updated_on>2026-06-23 22:01:28</sys_updated_on><sys_user_role display_value="x_snp_indian_mut_0.mutual_fund_user" name="x_snp_indian_mut_0.mutual_fund_user">ef38a3df3b2d0310ceca43a693e45ae1</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1893763557</payload_hash>
+        <record_name>x_snp_indian_mut_0_mutual_fund.x_snp_indian_mut_0.mutual_fund_user</record_name>
+        <reverted_from/>
+        <source>6108a3133b6d0310ceca43a693e45a7f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:01:28</sys_created_on>
+        <sys_id>1848ef133b6d0310ceca43a693e45a6d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ef680ac530000001</sys_recorded_at>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 22:01:28</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>9448ef13706d0310909baee0bd2c716c</update_guid>
+        <update_guid_history>9448ef13706d0310909baee0bd2c716c:-1893763557</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snp_indian_mut_0_mutual_fund.x_snp_indian_mut_0.mutual_fund_user">94f9ef973b6d0310ceca43a693e45a14</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:08:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>6adf028b361a497a82607a98e4fbcb44</sys_id>
+        <sys_metadata>c048ef133b6d0310ceca43a693e45a5f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snp_indian_mut_0_mutual_fund.x_snp_indian_mut_0.mutual_fund_user</sys_name>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_parent display_value="x_snp_indian_mut_0_mutual_fund">4448ef133b6d0310ceca43a693e45a40</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_scope_delete display_value="">d27105f5a39e43b3ad0ae9302c819c19</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_c048ef133b6d0310ceca43a693e45a5f</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_c048ef133b6d0310ceca43a693e45a5f">1848ef133b6d0310ceca43a693e45a6d</sys_update_version>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 22:08:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name/>
+        <active>true</active>
+        <client>true</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>current.canWrite() &amp;&amp; current.fund_id!=''</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>true</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Get Data</name>
+        <onclick>getData()</onclick>
+        <order>100</order>
+        <script><![CDATA[function getData() {
+    var fundId = g_form.getValue('fund_id');
+	g_form.addInfoMessage('Fetching data for mutual fund with ID ' + fundId);
+    var glideAjax = new GlideAjax('MutualFundRestProcessorClientApi');
+	glideAjax.addParam('sysparm_name', 'process');
+	glideAjax.addParam('sysparm_fund_id', fundId);
+	glideAjax.getXMLAnswer(callback);
+}
+
+function callback(answer) {
+	g_form.clearMessages();
+	var result = JSON.parse(answer);
+	if(Object.prototype.hasOwnProperty.call(result, 'url')) {
+		g_navigation.open(result.url);
+	} else if(Object.prototype.hasOwnProperty.call(result, 'error')) {
+		g_form.addErrorMessage(result.error);
+	}
+}]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:18:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>85eb2f5f3b6d0310ceca43a693e45abd</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Get Data</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_update_name>sys_ui_action_85eb2f5f3b6d0310ceca43a693e45abd</sys_update_name>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 22:41:45</sys_updated_on>
+        <table>x_snp_indian_mut_0_data_request</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

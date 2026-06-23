@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snp_indian_mut_0.MutualFundRestProcessorClientApi</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>MutualFundRestProcessorClientApi</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[class MutualFundRestProcessorClientApi extends global.AbstractAjaxProcessor {
+
+	process(_fundId) {
+		let result = {};
+		let fundId = this.getParameter('sysparm_fund_id') || _fundId;
+		let fundSysId = new MutualFundRestProcessor().process(fundId);
+		if(fundSysId) {
+			result.url = `x_snp_indian_mut_0_mutual_fund.do?sys_id=${fundSysId}`;
+		} else {
+			result.error = 'Failed to process mutual fund data.';
+		}
+		return JSON.stringify(result);
+	}
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>apurv.deshpande</sys_created_by>
+        <sys_created_on>2026-06-23 22:33:14</sys_created_on>
+        <sys_id>444caf9f3b6d0310ceca43a693e45aaf</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>MutualFundRestProcessorClientApi</sys_name>
+        <sys_package display_value="Indian Mutual Fund" source="x_snp_indian_mut_0">5d376b5f3b2d0310ceca43a693e45ab7</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Indian Mutual Fund">5d376b5f3b2d0310ceca43a693e45ab7</sys_scope>
+        <sys_update_name>sys_script_include_444caf9f3b6d0310ceca43a693e45aaf</sys_update_name>
+        <sys_updated_by>apurv.deshpande</sys_updated_by>
+        <sys_updated_on>2026-06-23 23:05:42</sys_updated_on>
+    </sys_script_include>
+</record_update>
